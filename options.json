@@ -1,0 +1,72 @@
+{
+  "model": "xgb",
+  "columns": [
+    "Gender",
+    "Customer Type",
+    "Type of Travel",
+    "Class",
+    "Age",
+    "Flight Distance",
+    "Departure Delay",
+    "Arrival Delay",
+    "Departure and Arrival Time Convenience",
+    "Ease of Online Booking",
+    "Check-in Service",
+    "Online Boarding",
+    "Gate Location",
+    "On-board Service",
+    "Seat Comfort",
+    "Leg Room Service",
+    "Cleanliness",
+    "Food and Drink",
+    "In-flight Service",
+    "In-flight Wifi Service",
+    "In-flight Entertainment",
+    "Baggage Handling"
+  ],
+  "categories": {
+    "Gender": [
+      "Female",
+      "Male"
+    ],
+    "Customer Type": [
+      "First-time",
+      "Returning"
+    ],
+    "Type of Travel": [
+      "Business",
+      "Personal"
+    ],
+    "Class": [
+      "Business",
+      "Economy",
+      "Economy Plus"
+    ]
+  },
+  "age": [
+    7,
+    85,
+    40
+  ],
+  "flight_distance": [
+    31,
+    4983,
+    844
+  ],
+  "delay_max": 1592,
+  "zero_counts": {
+    "Departure and Arrival Time Convenience": 6681,
+    "Ease of Online Booking": 5682,
+    "Check-in Service": 1,
+    "Online Boarding": 3080,
+    "Gate Location": 1,
+    "On-board Service": 5,
+    "Seat Comfort": 1,
+    "Leg Room Service": 598,
+    "Cleanliness": 14,
+    "Food and Drink": 132,
+    "In-flight Service": 5,
+    "In-flight Wifi Service": 3916,
+    "In-flight Entertainment": 18
+  }
+}
